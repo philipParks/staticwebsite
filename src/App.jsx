@@ -53,13 +53,13 @@ function App() {
           <p>Your questions, answered</p>
           <ul>
             <li>
-              <a href="https://vite.dev/" target="_blank">
+              <a href="https://booyesum.com/" target="_blank">
                 <img className="logo" src={booSVG} alt="" />
-                Explore Vite
+                Explore Booyesum
               </a>
             </li>
             <li>
-              <a href="https://react.dev/" target="_blank">
+              <a href="https://booyesum.com/" target="_blank">
                 <img className="button-icon" src={booSVG} alt="" />
                 Learn more
               </a>
@@ -71,7 +71,7 @@ function App() {
             <use href="/icons.svg#social-icon"></use>
           </svg>
           <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
+          <p>Join the Booyesum community</p>
           <ul>
             <li>
               <a href="https://github.com/philipParks" target="_blank">
@@ -92,9 +92,33 @@ function App() {
                   role="presentation"
                   aria-hidden="true"
                 >
-                  <use href="/icons.svg#discord-icon"></use>
+                  <use href="/icons.svg#facebook-icon"></use>
                 </svg>
                 Facebook
+              </a>
+            </li>
+            <li>
+              <a href="https://facebook.com/booyesum" target="_blank">
+                <svg
+                  className="button-icon"
+                  role="presentation"
+                  aria-hidden="true"
+                >
+                  <use href="/icons.svg#icon-close"></use>
+                </svg>
+                Close
+              </a>
+            </li>
+            <li>
+              <a href="https://facebook.com/booyesum" target="_blank">
+                <svg
+                  className="button-icon"
+                  role="presentation"
+                  aria-hidden="true"
+                >
+                  <use href="/icons.svg#icon-menu"></use>
+                </svg>
+                Menu
               </a>
             </li>
           </ul>
