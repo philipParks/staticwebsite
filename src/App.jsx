@@ -10,7 +10,7 @@ function App() {
   return (
     <>
       <section id="center">
-        <div>
+        {/* <div>
           <nav>
             <Link to="/">Home</Link> |{' '}
             <Link to="/projects">Projects</Link> |{' '}
@@ -24,7 +24,7 @@ function App() {
               <Route path="/contact" element={<Contact />} />
             </Routes>
           </main>
-        </div>
+        </div> */}
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
