@@ -94,7 +94,7 @@ function App() {
                 >
                   <use href="/icons.svg#discord-icon"></use>
                 </svg>
-                Discord
+                Facebook
               </a>
             </li>
           </ul>
