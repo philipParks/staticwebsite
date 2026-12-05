@@ -9,6 +9,21 @@ function App() {
 
   return (
     <>
+      <div>
+        <nav>
+          <Link to="/">Home</Link> |{' '}
+          <Link to="/projects">Projects</Link> |{' '}
+          <Link to="/contact">Contact</Link>
+        </nav>
+
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/projects" element={<Projects />} />
+            <Route path="/contact" element={<Contact />} />
+          </Routes>
+        </main>
+      </div>
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
